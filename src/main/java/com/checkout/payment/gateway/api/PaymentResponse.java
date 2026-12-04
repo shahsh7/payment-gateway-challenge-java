@@ -8,7 +8,7 @@ import java.util.UUID;
 public record PaymentResponse(
     UUID id,
     PaymentStatus status,
-    @JsonProperty("last_four_card_digits") int lastFourCardDigits,
+    @JsonProperty("last_four_card_digits") String lastFourCardDigits,
     @JsonProperty("expiry_month") int expiryMonth,
     @JsonProperty("expiry_year") int expiryYear,
     String currency,
